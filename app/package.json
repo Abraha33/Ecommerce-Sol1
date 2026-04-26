@@ -1,0 +1,14 @@
+{
+  "name": "catalog-sheets-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.0",
+    "node.js": "^0.0.1-security"
+  }
+}

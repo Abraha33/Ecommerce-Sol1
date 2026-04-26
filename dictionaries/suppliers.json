@@ -1,0 +1,2734 @@
+{
+  "suppliers": [
+    {
+      "id": "DUARTE_SHALOM",
+      "name": "Duarte Shalom",
+      "aliases": [
+        "DUARTE SHALOM"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ECOPLASTER",
+      "name": "Ecoplaster",
+      "aliases": [
+        "ECOPLASTER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FABRICA_DE_PALOS_LOS_PALITOS/DEISY_MILENA_GARCES",
+      "name": "Fabrica De Palos Los Palitos/Deisy Milena Garces",
+      "aliases": [
+        "FABRICA DE PALOS LOS PALITOS/DEISY MILENA GARCES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUICIONES_PAPELERIA_GRANERO_ORIENTAL",
+      "name": "Distribuiciones Papeleria Granero Oriental",
+      "aliases": [
+        "DISTRIBUICIONES PAPELERIA GRANERO ORIENTAL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DULCELANDIA",
+      "name": "Dulcelandia",
+      "aliases": [
+        "DULCELANDIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "UNIPLAST",
+      "name": "Uniplast",
+      "aliases": [
+        "UNIPLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JUAN_EVANGELISTA_CAICEDO",
+      "name": "Juan Evangelista Caicedo",
+      "aliases": [
+        "JUAN EVANGELISTA CAICEDO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LITHOPLASS",
+      "name": "Lithoplass",
+      "aliases": [
+        "LITHOPLASS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ANIBAL_ALARCON",
+      "name": "Anibal Alarcon",
+      "aliases": [
+        "ANIBAL ALARCON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OSCAR_MAURICIO_RUEDA_PARADA",
+      "name": "Oscar Mauricio Rueda Parada",
+      "aliases": [
+        "OSCAR MAURICIO RUEDA PARADA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LIBRERIA_Y_PAPELERIA_MONGUI",
+      "name": "Libreria Y Papeleria Mongui",
+      "aliases": [
+        "LIBRERIA Y PAPELERIA MONGUI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUCIONES_ONE_&_ONE",
+      "name": "Distribuciones One & One",
+      "aliases": [
+        "DISTRIBUCIONES ONE & ONE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ALEXIS_ZIPPER",
+      "name": "Alexis Zipper",
+      "aliases": [
+        "ALEXIS ZIPPER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ICOPORALCO",
+      "name": "Icoporalco",
+      "aliases": [
+        "ICOPORALCO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DEXIPLAST_PLASTICOS_Y_DESECHABLES",
+      "name": "Dexiplast Plasticos Y Desechables",
+      "aliases": [
+        "DEXIPLAST PLASTICOS Y DESECHABLES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTICOS_SARMIENTO",
+      "name": "Plasticos Sarmiento",
+      "aliases": [
+        "PLASTICOS SARMIENTO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "H&R_VASDECOL",
+      "name": "H&R Vasdecol",
+      "aliases": [
+        "H&R VASDECOL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTIBOLSAS_CENTRO",
+      "name": "Plastibolsas Centro",
+      "aliases": [
+        "PLASTIBOLSAS CENTRO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CASA_GRANEL",
+      "name": "Casa Granel",
+      "aliases": [
+        "CASA GRANEL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLÁSTICOS_TUTIPLAST",
+      "name": "Plásticos Tutiplast",
+      "aliases": [
+        "PLÁSTICOS TUTIPLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JOSE_ALFONZO",
+      "name": "Jose Alfonzo",
+      "aliases": [
+        "JOSE ALFONZO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MUNDO_ORO_PRODUCTOS_NATURALES",
+      "name": "Mundo Oro Productos Naturales",
+      "aliases": [
+        "MUNDO ORO PRODUCTOS NATURALES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "GRANEROLOSANDES",
+      "name": "Granerolosandes",
+      "aliases": [
+        "GRANERO LOS ANDES",
+        "GRANEROLOSANDES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "NERIO_ROBLES",
+      "name": "Nerio Robles",
+      "aliases": [
+        "NERIO ROBLES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "NUBIA_FIGUEROA_AYALA",
+      "name": "Nubia Figueroa Ayala",
+      "aliases": [
+        "NUBIA FIGUEROA AYALA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DAFAGRO",
+      "name": "Dafagro",
+      "aliases": [
+        "DAFAGRO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTISANDER",
+      "name": "Plastisander",
+      "aliases": [
+        "PLASTISANDER SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MILCAJAS_BIO",
+      "name": "Milcajas Bio",
+      "aliases": [
+        "MILCAJAS BIO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JPLAST",
+      "name": "Jplast",
+      "aliases": [
+        "JPLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SERVICIO_NACIONAL_DE_APRENDIZAJE",
+      "name": "Servicio Nacional De Aprendizaje",
+      "aliases": [
+        "SERVICIO NACIONAL DE APRENDIZAJE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INSTITUTO_COLOMBIANO_DE_BIENESTAR_FAMILIAR",
+      "name": "Instituto Colombiano De Bienestar Familiar",
+      "aliases": [
+        "INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PROTECCIÓN",
+      "name": "Protección",
+      "aliases": [
+        "PROTECCIÓN"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PORVENIR",
+      "name": "Porvenir",
+      "aliases": [
+        "PORVENIR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OLD_MUTUAL_FONDO_DE_PENSIONES_OBLIGATORIAS",
+      "name": "Old Mutual Fondo De Pensiones Obligatorias",
+      "aliases": [
+        "OLD MUTUAL FONDO DE PENSIONES OBLIGATORIAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OLD_MUTUAL_FONDO_ALTERNATIVO_DE_PENSIONES",
+      "name": "Old Mutual Fondo Alternativo De Pensiones",
+      "aliases": [
+        "OLD MUTUAL FONDO ALTERNATIVO DE PENSIONES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COLFONDOS",
+      "name": "Colfondos",
+      "aliases": [
+        "COLFONDOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_AUXILIOS_Y_DE_PRESTACIONES_DE_ACDAC",
+      "name": "Caja De Auxilios Y De Prestaciones De Acdac",
+      "aliases": [
+        "CAJA DE AUXILIOS Y DE PRESTACIONES DE ACDAC"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FONDO_DE_PREVISIÓN_SOCIAL_DEL_CONGRESO",
+      "name": "Fondo De Previsión Social Del Congreso",
+      "aliases": [
+        "FONDO DE PREVISIÓN SOCIAL DEL CONGRESO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "GLAZ_GROUP",
+      "name": "Glaz Group",
+      "aliases": [
+        "GLAZ GROUP"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PENSIONES_DE_ANTIOQUIA",
+      "name": "Pensiones De Antioquia",
+      "aliases": [
+        "PENSIONES DE ANTIOQUIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ADMINISTRADORA_COLOMBIANA_DE_PENSIONES_COLPENSIONES",
+      "name": "Administradora Colombiana De Pensiones Colpensiones",
+      "aliases": [
+        "ADMINISTRADORA COLOMBIANA DE PENSIONES COLPENSIONES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ARL_SEGUROS_DE_VIDA_COLPATRIA",
+      "name": "Arl Seguros De Vida Colpatria",
+      "aliases": [
+        "ARL SEGUROS DE VIDA COLPATRIA SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MARCOS_PICO/INMOBILIARIA",
+      "name": "Marcos Pico/Inmobiliaria",
+      "aliases": [
+        "MARCOS PICO/INMOBILIARIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMPAÑÍA_DE_SEGUROS_BOLÍVAR",
+      "name": "Compañía De Seguros Bolívar",
+      "aliases": [
+        "COMPAÑÍA DE SEGUROS BOLÍVAR SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SEGUROS_DE_VIDA_AURORA",
+      "name": "Seguros De Vida Aurora",
+      "aliases": [
+        "SEGUROS DE VIDA AURORA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ARP_ALFA",
+      "name": "Arp Alfa",
+      "aliases": [
+        "ARP ALFA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LIBERTY_SEGUROS_DE_VIDA",
+      "name": "Liberty Seguros De Vida",
+      "aliases": [
+        "LIBERTY SEGUROS DE VIDA SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "POSITIVA_COMPAÑÍA_DE_SEGUROS",
+      "name": "Positiva Compañía De Seguros",
+      "aliases": [
+        "POSITIVA COMPAÑÍA DE SEGUROS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COLMENA_RIESGOS_PROFESIONALES",
+      "name": "Colmena Riesgos Profesionales",
+      "aliases": [
+        "COLMENA RIESGOS PROFESIONALES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BOROJO_FRESCH",
+      "name": "Borojo Fresch",
+      "aliases": [
+        "BOROJO FRESCH"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ARL_SURA",
+      "name": "Arl Sura",
+      "aliases": [
+        "ARL SURA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LA_EQUIDAD_SEGUROS_DE_VIDA",
+      "name": "La Equidad Seguros De Vida",
+      "aliases": [
+        "LA EQUIDAD SEGUROS DE VIDA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MAPFRE_COLOMBIA_VIDA_SEGUROS",
+      "name": "Mapfre Colombia Vida Seguros",
+      "aliases": [
+        "MAPFRE COLOMBIA VIDA SEGUROS SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAMACOL",
+      "name": "Camacol",
+      "aliases": [
+        "CAMACOL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFENALCO_ANTIOQUIA_CCF",
+      "name": "Comfenalco Antioquia Ccf",
+      "aliases": [
+        "COMFENALCO ANTIOQUIA CCF"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUCIONES_MORGAN_HILL",
+      "name": "Distribuciones Morgan Hill",
+      "aliases": [
+        "DISTRIBUCIONES MORGAN HILL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_DE_ANTIOQUIA",
+      "name": "Caja De Compensación Familiar De Antioquia",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR DE ANTIOQUIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TOTAL_PLAST",
+      "name": "Total Plast",
+      "aliases": [
+        "TOTAL PLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_CAJACOPI_ATLÁNTICO",
+      "name": "Caja De Compensación Familiar Cajacopi Atlántico",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR CAJACOPI ATLÁNTICO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMBARRANQUILLA",
+      "name": "Combarranquilla",
+      "aliases": [
+        "COMBARRANQUILLA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUCIONES_NACIONALES_GA",
+      "name": "Distribuciones Nacionales Ga",
+      "aliases": [
+        "DISTRIBUCIONES NACIONALES GA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFAMILIAR_ATLÁNTICO",
+      "name": "Comfamiliar Atlántico",
+      "aliases": [
+        "COMFAMILIAR ATLÁNTICO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDULCOLPOR",
+      "name": "Indulcolpor",
+      "aliases": [
+        "INDULCOLPOR SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFENALCO_CARTAGENA",
+      "name": "Comfenalco Cartagena",
+      "aliases": [
+        "COMFENALCO CARTAGENA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FONDO_NACIONAL_DEL_AHORRO",
+      "name": "Fondo Nacional Del Ahorro",
+      "aliases": [
+        "FONDO NACIONAL DEL AHORRO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_DE_CARTAGENA",
+      "name": "Caja De Compensación Familiar De Cartagena",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR DE CARTAGENA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BBVA_WALLET",
+      "name": "Bbva Wallet",
+      "aliases": [
+        "BBVA WALLET"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFABOY",
+      "name": "Comfaboy",
+      "aliases": [
+        "COMFABOY"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DAVIPLATA",
+      "name": "Daviplata",
+      "aliases": [
+        "DAVIPLATA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "J_PLAST_ARAQUE",
+      "name": "J Plast Araque",
+      "aliases": [
+        "J PLAST ARAQUE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CCF_DE_CALDAS",
+      "name": "Ccf De Caldas",
+      "aliases": [
+        "CCF DE CALDAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "NEQUI",
+      "name": "Nequi",
+      "aliases": [
+        "NEQUI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFACA",
+      "name": "Comfaca",
+      "aliases": [
+        "COMFACA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JOSE_CORREDOR",
+      "name": "Jose Corredor",
+      "aliases": [
+        "JOSE CORREDOR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFACAUCA",
+      "name": "Comfacauca",
+      "aliases": [
+        "COMFACAUCA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PAOLA_CACERES_SALAZAR",
+      "name": "Paola Caceres Salazar",
+      "aliases": [
+        "PAOLA CACERES SALAZAR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_CESAR",
+      "name": "Caja De Compensación Familiar Cesar",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR COMPENSAR",
+        "CAJA DE COMPENSACIÓN FAMILIAR CESAR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JORGE_CACERES",
+      "name": "Jorge Caceres",
+      "aliases": [
+        "JORGE CACERES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFACOR",
+      "name": "Comfacor",
+      "aliases": [
+        "COMFACOR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JOSE_SISTEMAS",
+      "name": "Jose Sistemas",
+      "aliases": [
+        "JOSE SISTEMAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAFAM",
+      "name": "Cafam",
+      "aliases": [
+        "CAFAM"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ANDERSON_HERIBERTO_MENDEZ",
+      "name": "Anderson Heriberto Mendez",
+      "aliases": [
+        "ANDERSON HERIBERTO MENDEZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COLSUBSIDIO",
+      "name": "Colsubsidio",
+      "aliases": [
+        "COLSUBSIDIO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUCIONES_GED/GONZALO_ARISTIZABAL",
+      "name": "Distribuciones Ged/Gonzalo Aristizabal",
+      "aliases": [
+        "DISTRIBUCIONES GED/GONZALO ARISTIZABAL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTIVIDRIOS",
+      "name": "Plastividrios",
+      "aliases": [
+        "PLASTIVIDRIOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFACUNDI",
+      "name": "Comfacundi",
+      "aliases": [
+        "COMFACUNDI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ECOPLAST_BOGOTA_/ANA_YAMILE_OLAVE_CASTILLO",
+      "name": "Ecoplast Bogota /Ana Yamile Olave Castillo",
+      "aliases": [
+        "ECOPLAST BOGOTA /ANA YAMILE OLAVE CASTILLO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "GRUPO_YESTER",
+      "name": "Grupo Yester",
+      "aliases": [
+        "GRUPO YESTER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CCF_DEL_CHOCÓ",
+      "name": "Ccf Del Chocó",
+      "aliases": [
+        "CCF DEL CHOCÓ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JAVIER_EDUARDO_PEREZ_VANEGAS",
+      "name": "Javier Eduardo Perez Vanegas",
+      "aliases": [
+        "JAVIER EDUARDO PEREZ VANEGAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_DE_LA_GUAJIRA",
+      "name": "Caja De Compensación Familiar De La Guajira",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR DE LA GUAJIRA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OMAR_RENDON",
+      "name": "Omar Rendon",
+      "aliases": [
+        "OMAR RENDON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFAMILIAR_DEL_HUILA",
+      "name": "Comfamiliar Del Huila",
+      "aliases": [
+        "COMFAMILIAR DEL HUILA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LEIDY_CAROLINA_DISTRIBUCIONES",
+      "name": "Leidy Carolina Distribuciones",
+      "aliases": [
+        "LEIDY CAROLINA DISTRIBUCIONES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "WILLIAN_/VALERO",
+      "name": "Willian /Valero",
+      "aliases": [
+        "WILLIAN /VALERO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CCF_DEL_MAGDALENA",
+      "name": "Ccf Del Magdalena",
+      "aliases": [
+        "CCF DEL MAGDALENA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JORGE_ALEJANDRO_CACERES_SALAZAR",
+      "name": "Jorge Alejandro Caceres Salazar",
+      "aliases": [
+        "JORGE ALEJANDRO CACERES SALAZAR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COFREM_META",
+      "name": "Cofrem Meta",
+      "aliases": [
+        "COFREM META"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUIDORA_DE_BOLSAS_NEEGUEL",
+      "name": "Distribuidora De Bolsas Neeguel",
+      "aliases": [
+        "DISTRIBUIDORA DE BOLSAS NEEGUEL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CCF_DE_NARIÑO",
+      "name": "Ccf De Nariño",
+      "aliases": [
+        "CCF DE NARIÑO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUIDORA_DE_BOLSAS_Y_DESECHABLES",
+      "name": "Distribuidora De Bolsas Y Desechables",
+      "aliases": [
+        "DISTRIBUIDORA DE BOLSAS Y DESECHABLES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_DEL_ORIENTE",
+      "name": "Caja De Compensación Familiar Del Oriente",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR DEL ORIENTE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SANTIAGO_LEON_CASTAÑEDA_GOMEZ",
+      "name": "Santiago Leon Castañeda Gomez",
+      "aliases": [
+        "SANTIAGO LEON CASTAÑEDA GOMEZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMP_FAMILIAR_COMFANORTE",
+      "name": "Caja De Comp Familiar Comfanorte",
+      "aliases": [
+        "CAJA DE COMP FAMILIAR COMFANORTE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PARAFINADOS_MEDELLIN",
+      "name": "Parafinados Medellin",
+      "aliases": [
+        "PARAFINADOS MEDELLIN"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMP_FAMILIAR_DE_BARRANCABERMEJA_CAFABA",
+      "name": "Caja De Comp Familiar De Barrancabermeja Cafaba",
+      "aliases": [
+        "CAJA DE COMP FAMILIAR DE BARRANCABERMEJA CAFABA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CALIXTO_PACK",
+      "name": "Calixto Pack",
+      "aliases": [
+        "CALIXTO PACK"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJASAN",
+      "name": "Cajasan",
+      "aliases": [
+        "CAJASAN"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PAISA_ELKIN_DARIO_SARATE",
+      "name": "Paisa Elkin Dario Sarate",
+      "aliases": [
+        "PAISA ELKIN DARIO SARATE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFENALCO_SANTANDER",
+      "name": "Comfenalco Santander",
+      "aliases": [
+        "COMFENALCO SANTANDER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "YANIS_GONZALEZ",
+      "name": "Yanis Gonzalez",
+      "aliases": [
+        "YANIS GONZALEZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_DEL_SUCRE",
+      "name": "Caja De Compensación Familiar Del Sucre",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR DEL SUCRE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OTROS",
+      "name": "Otros",
+      "aliases": [
+        "OTROS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFENALCO_QUINDÍO",
+      "name": "Comfenalco Quindío",
+      "aliases": [
+        "COMFENALCO QUINDÍO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUMETALICOS_REINA",
+      "name": "Indumetalicos Reina",
+      "aliases": [
+        "INDUMETALICOS REINA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFAMILIAR_RISARALDA",
+      "name": "Comfamiliar Risaralda",
+      "aliases": [
+        "COMFAMILIAR RISARALDA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ARTICULOS_DE_REPOSTERIA_JJ",
+      "name": "Articulos De Reposteria Jj",
+      "aliases": [
+        "ARTICULOS DE REPOSTERIA JJ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CCF_DEL_SUR_DEL_TOLIMA_CAFASUR",
+      "name": "Ccf Del Sur Del Tolima Cafasur",
+      "aliases": [
+        "CCF DEL SUR DEL TOLIMA CAFASUR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INNOVARTE",
+      "name": "Innovarte",
+      "aliases": [
+        "INNOVARTE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFATOLIMA",
+      "name": "Comfatolima",
+      "aliases": [
+        "COMFATOLIMA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JESUS_MARIA_PINTO",
+      "name": "Jesus Maria Pinto",
+      "aliases": [
+        "JESUS MARIA PINTO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFENALCO_–TOLIMA",
+      "name": "Comfenalco –Tolima",
+      "aliases": [
+        "COMFENALCO –TOLIMA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CRISTALERIA_LA_PAZ",
+      "name": "Cristaleria La Paz",
+      "aliases": [
+        "CRISTALERIA LA PAZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFENALCO_VALLE",
+      "name": "Comfenalco Valle",
+      "aliases": [
+        "COMFENALCO VALLE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JONY_MONTEGUT",
+      "name": "Jony Montegut",
+      "aliases": [
+        "JONY MONTEGUT"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFANDI",
+      "name": "Comfandi",
+      "aliases": [
+        "COMFANDI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "GONZALO_SUAREZ",
+      "name": "Gonzalo Suarez",
+      "aliases": [
+        "GONZALO SUAREZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_DEL_PUTUMAYO",
+      "name": "Caja De Compensación Familiar Del Putumayo",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR DEL PUTUMAYO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JESUS_MARIA_PINTO_ANAYA",
+      "name": "Jesus Maria Pinto Anaya",
+      "aliases": [
+        "JESUS MARIA PINTO ANAYA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJASAI",
+      "name": "Cajasai",
+      "aliases": [
+        "CAJASAI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CARLOS_E_MONTOYA_R",
+      "name": "Carlos E Montoya R",
+      "aliases": [
+        "CARLOS E MONTOYA R"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMP_FAMILIAR_DEL_AMAZONAS_CAFAMAZ",
+      "name": "Caja De Comp Familiar Del Amazonas Cafamaz",
+      "aliases": [
+        "CAJA DE COMP FAMILIAR DEL AMAZONAS CAFAMAZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRIAS_DINA",
+      "name": "Industrias Dina",
+      "aliases": [
+        "INDUSTRIAS DINA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFIAR_CAJA_DE_COMPENSACION_FAMILIAR_DE_ARAUCA",
+      "name": "Comfiar Caja De Compensacion Familiar De Arauca",
+      "aliases": [
+        "COMFIAR CAJA DE COMPENSACION FAMILIAR DE ARAUCA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JHON_ALEXANDER_CASTILLO",
+      "name": "Jhon Alexander Castillo",
+      "aliases": [
+        "JHON ALEXANDER CASTILLO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMCAJA",
+      "name": "Comcaja",
+      "aliases": [
+        "COMCAJA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "HERNAN_HUMBERTO_FLORES_CACERES",
+      "name": "Hernan Humberto Flores Caceres",
+      "aliases": [
+        "HERNAN HUMBERTO FLORES CACERES",
+        "HERMAN HUMBERTO FLORES CACERES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COMFACASANARE",
+      "name": "Comfacasanare",
+      "aliases": [
+        "COMFACASANARE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_DE_BOGOTÁ",
+      "name": "Banco De Bogotá",
+      "aliases": [
+        "BANCO DE BOGOTÁ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OSCAR_BOLSAS_DE_ASEO",
+      "name": "Oscar Bolsas De Aseo",
+      "aliases": [
+        "OSCAR BOLSAS DE ASEO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_POPULAR",
+      "name": "Banco Popular",
+      "aliases": [
+        "BANCO POPULAR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUCIONES_GED",
+      "name": "Distribuciones Ged",
+      "aliases": [
+        "DISTRIBUCIONES GED"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_CORPBANCA",
+      "name": "Banco Corpbanca",
+      "aliases": [
+        "BANCO CORPBANCA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SNEIDER_ANGARITA",
+      "name": "Sneider Angarita",
+      "aliases": [
+        "SNEIDER ANGARITA",
+        "ESNEIDER ANGARITA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCOLOMBIA",
+      "name": "Bancolombia",
+      "aliases": [
+        "BANCOLOMBIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISPLAS_SORBETO",
+      "name": "Displas Sorbeto",
+      "aliases": [
+        "DISPLAS SORBETO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_GNB_SUDAMERIS",
+      "name": "Banco Gnb Sudameris",
+      "aliases": [
+        "BANCO GNB SUDAMERIS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JAVIER_CASTILLO",
+      "name": "Javier Castillo",
+      "aliases": [
+        "JAVIER CASTILLO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_DE_OCCIDENTE",
+      "name": "Banco De Occidente",
+      "aliases": [
+        "BANCO DE OCCIDENTE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PAISITA_PAISITA_PAISITA",
+      "name": "Paisita Paisita Paisita",
+      "aliases": [
+        "PAISITA PAISITA PAISITA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_CAJA_SOCIAL",
+      "name": "Banco Caja Social",
+      "aliases": [
+        "BANCO CAJA SOCIAL"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTICOS_ARIAGUI",
+      "name": "Plasticos Ariagui",
+      "aliases": [
+        "PLASTICOS ARIAGUI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_DAVIVIENDA",
+      "name": "Banco Davivienda",
+      "aliases": [
+        "BANCO DAVIVIENDA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JORGE_ALBERTO_ROJAS/PLASTIMAR",
+      "name": "Jorge Alberto Rojas/Plastimar",
+      "aliases": [
+        "JORGE ALBERTO ROJAS/PLASTIMAR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_COLPATRIA",
+      "name": "Banco Colpatria",
+      "aliases": [
+        "BANCO COLPATRIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "EL_PISCO_BUMANGUEZ_BUMANGUEZ",
+      "name": "El Pisco Bumanguez Bumanguez",
+      "aliases": [
+        "EL PISCO BUMANGUEZ BUMANGUEZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_W",
+      "name": "Banco W",
+      "aliases": [
+        "BANCO W"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ADRIPAST_LA_16",
+      "name": "Adripast La 16",
+      "aliases": [
+        "ADRIPAST LA 16"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DALE!",
+      "name": "Dale!",
+      "aliases": [
+        "DALE!"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTIMAX_SANTANDER",
+      "name": "Plastimax Santander",
+      "aliases": [
+        "PLASTIMAX SANTANDER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_FINANDINA",
+      "name": "Banco Finandina",
+      "aliases": [
+        "BANCO FINANDINA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEGACOLOR",
+      "name": "Megacolor",
+      "aliases": [
+        "MEGACOLOR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_FALABELLA",
+      "name": "Banco Falabella",
+      "aliases": [
+        "BANCO FALABELLA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTICOS_URIBE",
+      "name": "Plasticos Uribe",
+      "aliases": [
+        "PLASTICOS URIBE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_PICHINCHA",
+      "name": "Banco Pichincha",
+      "aliases": [
+        "BANCO PICHINCHA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DANIEL_BELLOSO",
+      "name": "Daniel Belloso",
+      "aliases": [
+        "DANIEL BELLOSO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_SANTANDER",
+      "name": "Banco Santander",
+      "aliases": [
+        "BANCO SANTANDER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MEDIMASK_FABRICA_DE_TAPABOCAS",
+      "name": "Medimask Fabrica De Tapabocas",
+      "aliases": [
+        "MEDIMASK FABRICA DE TAPABOCAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_MUNDO_MUJER",
+      "name": "Banco Mundo Mujer",
+      "aliases": [
+        "BANCO MUNDO MUJER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LUIS_ALFONZO_CADENAS",
+      "name": "Luis Alfonzo Cadenas",
+      "aliases": [
+        "LUIS ALFONZO CADENAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MIBANCO",
+      "name": "Mibanco",
+      "aliases": [
+        "MIBANCO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DARIO_HERNANDEZ",
+      "name": "Dario Hernandez",
+      "aliases": [
+        "DARIO HERNANDEZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCO_SERFINANZA",
+      "name": "Banco Serfinanza",
+      "aliases": [
+        "BANCO SERFINANZA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MARIA_PATRICIA_JARAMILLO_GARCIA",
+      "name": "Maria Patricia Jaramillo Garcia",
+      "aliases": [
+        "MARIA PATRICIA JARAMILLO GARCIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BANCOLDEX",
+      "name": "Bancoldex",
+      "aliases": [
+        "BANCOLDEX"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ELKIN_DARIO_DARIO_DARIO",
+      "name": "Elkin Dario Dario Dario",
+      "aliases": [
+        "ELKIN DARIO DARIO DARIO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTICOS_Y_DESECHABLES_DEL_NORTE",
+      "name": "Plasticos Y Desechables Del Norte",
+      "aliases": [
+        "PLASTICOS Y DESECHABLES DEL NORTE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BBVA_COLOMBIA",
+      "name": "Bbva Colombia",
+      "aliases": [
+        "BBVA COLOMBIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JORGE_HERNANDEZ",
+      "name": "Jorge Hernandez",
+      "aliases": [
+        "JORGE HERNANDEZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "EMPRESAS_PÚBLICAS_DE_MEDELLÍN_DEPARTAMENTO_MÉDICO",
+      "name": "Empresas Públicas De Medellín Departamento Médico",
+      "aliases": [
+        "EMPRESAS PÚBLICAS DE MEDELLÍN DEPARTAMENTO MÉDICO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "NUBIA_MARIN",
+      "name": "Nubia Marin",
+      "aliases": [
+        "NUBIA MARIN"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FONDO_DE_PASIVO_SOCIAL_DE_FERROCARRILES",
+      "name": "Fondo De Pasivo Social De Ferrocarriles",
+      "aliases": [
+        "FONDO DE PASIVO SOCIAL DE FERROCARRILES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OSCAR_LEON_LEON_LEON",
+      "name": "Oscar Leon Leon Leon",
+      "aliases": [
+        "OSCAR LEON LEON LEON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ALIANSALUD_EPS",
+      "name": "Aliansalud Eps",
+      "aliases": [
+        "ALIANSALUD EPS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "OSCAR_LEON",
+      "name": "Oscar Leon",
+      "aliases": [
+        "OSCAR LEON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SALUD_TOTAL",
+      "name": "Salud Total",
+      "aliases": [
+        "SALUD TOTAL SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DURAN_DURAN",
+      "name": "Duran Duran",
+      "aliases": [
+        "DURAN DURAN SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAFESALUD_EPS",
+      "name": "Cafesalud Eps",
+      "aliases": [
+        "CAFESALUD EPS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "VANE_PLAST",
+      "name": "Vane Plast",
+      "aliases": [
+        "VANE PLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SUESCUN_COMPANY",
+      "name": "Suescun Company",
+      "aliases": [
+        "SUESCUN COMPANY SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "EPS_SANITAS",
+      "name": "Eps Sanitas",
+      "aliases": [
+        "EPS SANITAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "VICTOR_LARROTA",
+      "name": "Victor Larrota",
+      "aliases": [
+        "VICTOR LARROTA",
+        "VICTOR LA ROTA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "EPS_SURA",
+      "name": "Eps Sura",
+      "aliases": [
+        "EPS SURA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "KIVE_ANDINA",
+      "name": "Kive Andina",
+      "aliases": [
+        "KIVE ANDINA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COOMEVA_EPS",
+      "name": "Coomeva Eps",
+      "aliases": [
+        "COOMEVA EPS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "GUACAMAYAS_PLASTICOS",
+      "name": "Guacamayas Plasticos",
+      "aliases": [
+        "GUACAMAYAS PLASTICOS SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FAMISANAR",
+      "name": "Famisanar",
+      "aliases": [
+        "FAMISANAR"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "VVVV",
+      "name": "Vvvv",
+      "aliases": [
+        "VVVV"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PELETERIA_Y_LOMAS",
+      "name": "Peleteria Y Lomas",
+      "aliases": [
+        "PELETERIA Y LOMAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SERVICIO_OCCIDENTAL_DE_SALUD_SOS",
+      "name": "Servicio Occidental De Salud Sos",
+      "aliases": [
+        "SERVICIO OCCIDENTAL DE SALUD SOS SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FONANDES",
+      "name": "Fonandes",
+      "aliases": [
+        "FONANDES SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CRUZ_BLANCA",
+      "name": "Cruz Blanca",
+      "aliases": [
+        "CRUZ BLANCA SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JC_DISTRIBUIDORA",
+      "name": "Jc Distribuidora",
+      "aliases": [
+        "JC DISTRIBUIDORA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SALUDVIDA__EPS",
+      "name": "Saludvida  Eps",
+      "aliases": [
+        "SALUDVIDA SA EPS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CARLOS_CUCUTA",
+      "name": "Carlos Cucuta",
+      "aliases": [
+        "CARLOS CUCUTA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "NUEVA_EPS",
+      "name": "Nueva Eps",
+      "aliases": [
+        "NUEVA EPS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "VASANDER",
+      "name": "Vasander",
+      "aliases": [
+        "VASANDER"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FONDO_DE_SOLIDARIDAD_Y_GARANTÍA_FOSYGA",
+      "name": "Fondo De Solidaridad Y Garantía Fosyga",
+      "aliases": [
+        "FONDO DE SOLIDARIDAD Y GARANTÍA FOSYGA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUCIONES_JA_MORA",
+      "name": "Distribuciones Ja Mora",
+      "aliases": [
+        "DISTRIBUCIONES JA MORA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TECNAS__BIC",
+      "name": "Tecnas  Bic",
+      "aliases": [
+        "TECNAS SA BIC"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ENTIDAD_ADMINISTRADORA_DE_RÉGIMEN_SUBSIDIADO_CONVIDA",
+      "name": "Entidad Administradora De Régimen Subsidiado Convida",
+      "aliases": [
+        "ENTIDAD ADMINISTRADORA DE RÉGIMEN SUBSIDIADO CONVIDA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TRASNPORTE_SANTAMARIA",
+      "name": "Trasnporte Santamaria",
+      "aliases": [
+        "TRASNPORTE SANTAMARIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAPRESOCA_EPS",
+      "name": "Capresoca Eps",
+      "aliases": [
+        "CAPRESOCA EPS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PALSTIBRAIAN",
+      "name": "Palstibraian",
+      "aliases": [
+        "PALSTIBRAIAN"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAPITAL_SALUD_EPSS",
+      "name": "Capital Salud Epss",
+      "aliases": [
+        "CAPITAL SALUD EPSS SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FRANCISCO_GIANNITTI",
+      "name": "Francisco Giannitti",
+      "aliases": [
+        "FRANCISCO GIANNITTI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ASOCIACIÓN_DE_CABILDOS_INDÍGENAS_DEL_CESAR_DUSAKAWI",
+      "name": "Asociación De Cabildos Indígenas Del Cesar Dusakawi",
+      "aliases": [
+        "ASOCIACIÓN DE CABILDOS INDÍGENAS DEL CESAR DUSAKAWI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ENVASES_&_ENVASES",
+      "name": "Envases & Envases",
+      "aliases": [
+        "ENVASES & ENVASES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ASOCIACIÓN_DE_CABILDOS_INDÍGENAS_DEL_RESGUARDO_INDÍGENA_ZENÚ_DE_SAN_ANDRÉS_DE_SOTAVENTO_CÓRDOBA_-_SUCRE_MANEXKA",
+      "name": "Asociación De Cabildos Indígenas Del Resguardo Indígena Zenú De San Andrés De Sotavento Córdoba - Sucre Manexka",
+      "aliases": [
+        "ASOCIACIÓN DE CABILDOS INDÍGENAS DEL RESGUARDO INDÍGENA ZENÚ DE SAN ANDRÉS DE SOTAVENTO CÓRDOBA - SUCRE MANEXKA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ECOCUBIERTOS_COLOMBIA",
+      "name": "Ecocubiertos Colombia",
+      "aliases": [
+        "ECOCUBIERTOS COLOMBIA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BAMBU_BIODEG",
+      "name": "Bambu Biodeg",
+      "aliases": [
+        "BAMBU BIODEG SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ASOCIACIÓN_INDÍGENA_DEL_CAUCA_-_AIC",
+      "name": "Asociación Indígena Del Cauca - Aic",
+      "aliases": [
+        "ASOCIACIÓN INDÍGENA DEL CAUCA - AIC"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "YADIRA_BERNAL_CASTELLANOS",
+      "name": "Yadira Bernal Castellanos",
+      "aliases": [
+        "YADIRA BERNAL CASTELLANOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ENTIDAD_PROMOTORA_DE_SALUD_ANAS_WAYUU_EPSI",
+      "name": "Entidad Promotora De Salud Anas Wayuu Epsi",
+      "aliases": [
+        "ENTIDAD PROMOTORA DE SALUD ANAS WAYUU EPSI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JOSE_DARIO_HERNANDEZ_REY",
+      "name": "Jose Dario Hernandez Rey",
+      "aliases": [
+        "JOSE DARIO HERNANDEZ REY"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ENTIDAD_PROMOTORA_DE_SALUD_MALLAMAS_EPSI",
+      "name": "Entidad Promotora De Salud Mallamas Epsi",
+      "aliases": [
+        "ENTIDAD PROMOTORA DE SALUD MALLAMAS EPSI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTI_DIAZ",
+      "name": "Plasti Diaz",
+      "aliases": [
+        "PLASTI DIAZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ENTIDAD_PROMOTORA_DE_SALUD_PIJAOSALUD_EPSI",
+      "name": "Entidad Promotora De Salud Pijaosalud Epsi",
+      "aliases": [
+        "ENTIDAD PROMOTORA DE SALUD PIJAOSALUD EPSI"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DAVID_TELLEZ_Y_ASOC",
+      "name": "David Tellez Y Asoc",
+      "aliases": [
+        "DAVID TELLEZ Y ASOC"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "EMPRESA_MUTUAL_PARA_EL_DESARROLLO_INTEGRAL_DE_LA_SALUD_ESS_EMDISALUD_ESS",
+      "name": "Empresa Mutual Para El Desarrollo Integral De La Salud Ess Emdisalud Ess",
+      "aliases": [
+        "EMPRESA MUTUAL PARA EL DESARROLLO INTEGRAL DE LA SALUD ESS EMDISALUD ESS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "VIOPLAST",
+      "name": "Vioplast",
+      "aliases": [
+        "VIOPLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ASOCIACIÓN_MUTUAL_SER_EMPRESA_SOLIDARÍA_DE_SALUD_ESS",
+      "name": "Asociación Mutual Ser Empresa Solidaría De Salud Ess",
+      "aliases": [
+        "ASOCIACIÓN MUTUAL SER EMPRESA SOLIDARÍA DE SALUD ESS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DESECHABLES_Y_PLASTICOS_LA_33",
+      "name": "Desechables Y Plasticos La 33",
+      "aliases": [
+        "DESECHABLES Y PLASTICOS LA 33 SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ASOCIACIÓN_MUTUAL_EMPRESA_SOLIDARIA_DE_SALUD_DE_NARIÑO_ESS_EMSSANAR_ESS",
+      "name": "Asociación Mutual Empresa Solidaria De Salud De Nariño Ess Emssanar Ess",
+      "aliases": [
+        "ASOCIACIÓN MUTUAL EMPRESA SOLIDARIA DE SALUD DE NARIÑO ESS EMSSANAR ESS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MAYERLY_SUAREZ_FORERO",
+      "name": "Mayerly Suarez Forero",
+      "aliases": [
+        "MAYERLY SUAREZ FORERO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COOPERATIVA_DE_SALUD_Y_DESARROLLO_INTEGRAL_DE_LA_ZONA_SUR_ORIENTAL_DE_CARTAGENA__COOSALUD_ESS",
+      "name": "Cooperativa De Salud Y Desarrollo Integral De La Zona Sur Oriental De Cartagena  Coosalud Ess",
+      "aliases": [
+        "COOPERATIVA DE SALUD Y DESARROLLO INTEGRAL DE LA ZONA SUR ORIENTAL DE CARTAGENA LTDA COOSALUD ESS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LIBIA_YANETH_TRIANA_DE_PINTO",
+      "name": "Libia Yaneth Triana De Pinto",
+      "aliases": [
+        "LIBIA YANETH TRIANA DE PINTO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COOPERATIVA_DE_SALUD_COMUNITARIA_COMPARTA",
+      "name": "Cooperativa De Salud Comunitaria Comparta",
+      "aliases": [
+        "COOPERATIVA DE SALUD COMUNITARIA COMPARTA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DORA_INES_MONSALVE",
+      "name": "Dora Ines Monsalve",
+      "aliases": [
+        "DORA INES MONSALVE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ASOCIACIÓN_MUTUAL_LA_ESPERANZA_ASMET_SALUD",
+      "name": "Asociación Mutual La Esperanza Asmet Salud",
+      "aliases": [
+        "ASOCIACIÓN MUTUAL LA ESPERANZA ASMET SALUD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CLARA_MARTINEZ_GALLO",
+      "name": "Clara Martinez Gallo",
+      "aliases": [
+        "CLARA MARTINEZ GALLO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ASOCIACIÓN_MUTUAL_BARRIOS_UNIDOS_DE_QUIBDÓ_ESS_AMBUQ",
+      "name": "Asociación Mutual Barrios Unidos De Quibdó Ess Ambuq",
+      "aliases": [
+        "ASOCIACIÓN MUTUAL BARRIOS UNIDOS DE QUIBDÓ ESS AMBUQ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CENTRAL_PLAST/_SRA_CLAUDIA",
+      "name": "Central Plast/ Sra Claudia",
+      "aliases": [
+        "CENTRAL PLAST/ SRA CLAUDIA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ENTIDAD_COOPERATIVA_SOLIDARIA_DE_SALUD_ECOOPSOS",
+      "name": "Entidad Cooperativa Solidaria De Salud Ecoopsos",
+      "aliases": [
+        "ENTIDAD COOPERATIVA SOLIDARIA DE SALUD ECOOPSOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PEGAS_Y_CINTAS_ELIANA_FIGUERA_GONZALES",
+      "name": "Pegas Y Cintas Eliana Figuera Gonzales",
+      "aliases": [
+        "PEGAS Y CINTAS ELIANA FIGUERA GONZALES"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CAJA_DE_COMPENSACIÓN_FAMILIAR_DE_ANTIOQUÍA_-_COMFAMA_-_HOY_SAVIA_SALUD_EPS",
+      "name": "Caja De Compensación Familiar De Antioquía - Comfama - Hoy Savia Salud Eps",
+      "aliases": [
+        "CAJA DE COMPENSACIÓN FAMILIAR DE ANTIOQUÍA - COMFAMA - HOY SAVIA SALUD EPS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LUSMILA_FIGUEROA_GUTIERREZ",
+      "name": "Lusmila Figueroa Gutierrez",
+      "aliases": [
+        "LUSMILA FIGUEROA GUTIERREZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TATIPLAST_CA",
+      "name": "Tatiplast Ca",
+      "aliases": [
+        "TATIPLAST CA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TERPEL_BOMBA_DE_SERVICIOS",
+      "name": "Terpel Bomba De Servicios",
+      "aliases": [
+        "TERPEL BOMBA DE SERVICIOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DESEPLAST",
+      "name": "Deseplast",
+      "aliases": [
+        "DESEPLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ICOPOLOMEROS",
+      "name": "Icopolomeros",
+      "aliases": [
+        "ICOPOLOMEROS SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CHARLY_PLAST",
+      "name": "Charly Plast",
+      "aliases": [
+        "CHARLY PLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUIDORA_GALVIS_CASTILLO",
+      "name": "Distribuidora Galvis Castillo",
+      "aliases": [
+        "DISTRIBUIDORA GALVIS CASTILLO LTDA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COENPLAS",
+      "name": "Coenplas",
+      "aliases": [
+        "COENPLAS SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TODO_ASEO",
+      "name": "Todo Aseo",
+      "aliases": [
+        "TODO ASEO LTDA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLAST_GARZON",
+      "name": "Plast Garzon",
+      "aliases": [
+        "PLAST GARZON"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SURTIORIENTE",
+      "name": "Surtioriente",
+      "aliases": [
+        "SURTIORIENTE SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIALGUSTO",
+      "name": "Distrialgusto",
+      "aliases": [
+        "DISTRIALGUSTO SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIABASTOS",
+      "name": "Distriabastos",
+      "aliases": [
+        "DISTRIABASTOS SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SUQUIN",
+      "name": "Suquin",
+      "aliases": [
+        "SUQUIN SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "LA_MUELA",
+      "name": "La Muela",
+      "aliases": [
+        "LA MUELA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "GRANUPLAST",
+      "name": "Granuplast",
+      "aliases": [
+        "GRANUPLAST S A"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "REPRESENTACIONES_LASTRA_EJE_CAFETERO",
+      "name": "Representaciones Lastra Eje Cafetero",
+      "aliases": [
+        "REPRESENTACIONES LASTRA EJE CAFETERO LTDA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PROTEX",
+      "name": "Protex",
+      "aliases": [
+        "PROTEX SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FADEVESA_SAAS",
+      "name": "Fadevesa Saas",
+      "aliases": [
+        "FADEVESA SAAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SOLO_PLAST",
+      "name": "Solo Plast",
+      "aliases": [
+        "SOLO PLAST SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PRODIPOL_Y_CIA",
+      "name": "Prodipol Y Cia",
+      "aliases": [
+        "PRODIPOL Y CIA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INTERCOMERCIO_JOAO",
+      "name": "Intercomercio Joao",
+      "aliases": [
+        "INTERCOMERCIO JOAO SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FAYCO",
+      "name": "Fayco",
+      "aliases": [
+        "FAYCO SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "AJOVER",
+      "name": "Ajover",
+      "aliases": [
+        "AJOVER SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PRODESCOL",
+      "name": "Prodescol",
+      "aliases": [
+        "PRODESCOL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FABRICA_DE_BOLSAS_UNIBOL",
+      "name": "Fabrica De Bolsas Unibol",
+      "aliases": [
+        "FABRICA DE BOLSAS UNIBOL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUCIONES_PASTOR_JULIO_DELGADO",
+      "name": "Distribuciones Pastor Julio Delgado",
+      "aliases": [
+        "DISTRIBUCIONES PASTOR JULIO DELGADO SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ALICO",
+      "name": "Alico",
+      "aliases": [
+        "ALICO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PIEDRAHITA_ARANGO_COMERCIAL",
+      "name": "Piedrahita Arango Comercial",
+      "aliases": [
+        "PIEDRAHITA ARANGO COMERCIAL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIPLAST",
+      "name": "Distriplast",
+      "aliases": [
+        "DISTRIPLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DESECHABLES_EL_PRADO_DESECHABLES_EL_PRADO",
+      "name": "Desechables El Prado Desechables El Prado",
+      "aliases": [
+        "DESECHABLES EL PRADO DESECHABLES EL PRADO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CARBOLSAS",
+      "name": "Carbolsas",
+      "aliases": [
+        "CARBOLSAS SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ARIAS_Y_CIA",
+      "name": "Arias Y Cia",
+      "aliases": [
+        "ARIAS Y CIA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CARLIPLAST",
+      "name": "Carliplast",
+      "aliases": [
+        "CARLIXPLAST",
+        "CARLIPLAST SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PALILLOS_PLASTICOS_BUCARAMANGA",
+      "name": "Palillos Plasticos Bucaramanga",
+      "aliases": [
+        "PALILLOS PLASTICOS BUCARAMANGA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CACHARRERIA_LOS_MARINILLOS",
+      "name": "Cacharreria Los Marinillos",
+      "aliases": [
+        "CACHARRERIA LOS MARINILLOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRI_COLOMBIANA_DE_PAPELES_INCOLPA",
+      "name": "Industri Colombiana De Papeles Incolpa",
+      "aliases": [
+        "INDUSTRI COLOMBIANA DE PAPELES INCOLPA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INCOLPA",
+      "name": "Incolpa",
+      "aliases": [
+        "INCOLPA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DYR_COMPANY",
+      "name": "Dyr Company",
+      "aliases": [
+        "DYR COMPANY SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CELLUX_COLOMBIANA",
+      "name": "Cellux Colombiana",
+      "aliases": [
+        "CELLUX COLOMBIANA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PAPELES_REGIONALES",
+      "name": "Papeles Regionales",
+      "aliases": [
+        "PAPELES REGIONALES SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BOLSAS_PAISA",
+      "name": "Bolsas Paisa",
+      "aliases": [
+        "BOLSAS PAISA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRIAS_PLASTICAS_GUTVAN_EU",
+      "name": "Industrias Plasticas Gutvan Eu",
+      "aliases": [
+        "INDUSTRIAS PLASTICAS GUTVAN EU"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTIC_GROUP",
+      "name": "Plastic Group",
+      "aliases": [
+        "PLASTIC GROUP SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MARINA_FEGALY",
+      "name": "Marina Fegaly",
+      "aliases": [
+        "MARINA FEGALY"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRIAS_COLOMBIANAS_G",
+      "name": "Industrias Colombianas G",
+      "aliases": [
+        "INDUSTRIAS COLOMBIANAS G SAS",
+        "INDUSTRIA COLOMBIANA G SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SALSAMENTARIA_FERNANDO",
+      "name": "Salsamentaria Fernando",
+      "aliases": [
+        "SALSAMENTARIA FERNANDO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUPLAST_DEL_ORIENTE",
+      "name": "Induplast Del Oriente",
+      "aliases": [
+        "INDUPLAST DEL ORIENTE SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JESUS_PINYUE",
+      "name": "Jesus Pinyue",
+      "aliases": [
+        "JESUS PINYUE"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRIAS_PLASTICAS_JAERPLST",
+      "name": "Industrias Plasticas Jaerplst",
+      "aliases": [
+        "INDUSTRIAS PLASTICAS JAERPLST SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRIAS_PALSTICAS_NOVAPLAST",
+      "name": "Industrias Palsticas Novaplast",
+      "aliases": [
+        "INDUSTRIAS PALSTICAS NOVAPLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "VIVERES_PANCHITA",
+      "name": "Viveres Panchita",
+      "aliases": [
+        "VIVERES PANCHITA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SEED_PACK",
+      "name": "Seed Pack",
+      "aliases": [
+        "SEED PACK SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INVERSIONES_AXTRAL",
+      "name": "Inversiones Axtral",
+      "aliases": [
+        "INVERSIONES AXTRAL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SOLU_ZIPPER",
+      "name": "Solu Zipper",
+      "aliases": [
+        "SOLU ZIPPER SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "JUSTO_&_BUENO",
+      "name": "Justo & Bueno",
+      "aliases": [
+        "JUSTO & BUENO"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "VASOS_Y_BOLSAS_DEL_CARIBE_VBC",
+      "name": "Vasos Y Bolsas Del Caribe Vbc",
+      "aliases": [
+        "VASOS Y BOLSAS DEL CARIBE VBC SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SIDELL",
+      "name": "Sidell",
+      "aliases": [
+        "SIDELL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TECNI-ROLLO_S",
+      "name": "Tecni-Rollo S",
+      "aliases": [
+        "TECNI-ROLLOS",
+        "TECNI-ROLLO S"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "SUPER_DESECHABLES_DEL_NORTE",
+      "name": "Super Desechables Del Norte",
+      "aliases": [
+        "SUPER DESECHABLES DEL NORTE SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ICOEXPANDIDOS",
+      "name": "Icoexpandidos",
+      "aliases": [
+        "ICOEXPANDIDOS SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISANT",
+      "name": "Disant",
+      "aliases": [
+        "DISANT SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTICOS_MONACO",
+      "name": "Plasticos Monaco",
+      "aliases": [
+        "PLASTICOS MONACO SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BARVAL_COLOMBIA",
+      "name": "Barval Colombia",
+      "aliases": [
+        "BARVAL COLOMBIA SA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "NELTA",
+      "name": "Nelta",
+      "aliases": [
+        "NELTA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "CARDENAS_R_DIANA/KAROL_PLAST",
+      "name": "Cardenas R Diana/Karol Plast",
+      "aliases": [
+        "CARDENAS R DIANA/KAROL PLAST"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRIAS_MARPLAST",
+      "name": "Industrias Marplast",
+      "aliases": [
+        "INDUSTRIAS MARPLAST SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "MULTIPROPOSITO",
+      "name": "Multiproposito",
+      "aliases": [
+        "MULTIPROPOSITO SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTICOS_SUPER_PLAST",
+      "name": "Plasticos Super Plast",
+      "aliases": [
+        "PLASTICOS SUPER PLAST SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ETERNA",
+      "name": "Eterna",
+      "aliases": [
+        "ETERNA"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "UNIVERSO_MERCANTIL",
+      "name": "Universo Mercantil",
+      "aliases": [
+        "UNIVERSO MERCANTIL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "FABARIPOR",
+      "name": "Fabaripor",
+      "aliases": [
+        "FABARIPOR SAS",
+        "FABRIPOR SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBOCOL",
+      "name": "Distribocol",
+      "aliases": [
+        "DISTRIBOCOL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INDUSTRIAS_PLASTICAS_PLASTISAGC",
+      "name": "Industrias Plasticas Plastisagc",
+      "aliases": [
+        "INDUSTRIAS PLASTICAS PLASTISAGC SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "BIOPALSTICOS_M&M",
+      "name": "Biopalsticos M&M",
+      "aliases": [
+        "BIOPALSTICOS M&M"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PLASTISAGC",
+      "name": "Plastisagc",
+      "aliases": [
+        "PLASTISAGC"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "COLPLASTNORT",
+      "name": "Colplastnort",
+      "aliases": [
+        "COLPLASTNORT SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUIDORA_GUSTAVO_GALVIS",
+      "name": "Distribuidora Gustavo Galvis",
+      "aliases": [
+        "DISTRIBUIDORA GUSTAVO GALVIS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "INGRID_JULIANA_MANRIQUE_LOPEZ",
+      "name": "Ingrid Juliana Manrique Lopez",
+      "aliases": [
+        "INGRID JULIANA MANRIQUE LOPEZ"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "GRUPO_EMPRESARIAL_FORVEL",
+      "name": "Grupo Empresarial Forvel",
+      "aliases": [
+        "GRUPO EMPRESARIAL FORVEL SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUICIONES_CHEVERE",
+      "name": "Distribuiciones Chevere",
+      "aliases": [
+        "DISTRIBUICIONES CHEVERE SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "QUINTER_PLAST",
+      "name": "Quinter Plast",
+      "aliases": [
+        "QUINTER PLAST SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ECOBOLSAS_CARIBE",
+      "name": "Ecobolsas Caribe",
+      "aliases": [
+        "ECOBOLSAS CARIBE SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ECOVASOS_CARIBE",
+      "name": "Ecovasos Caribe",
+      "aliases": [
+        "ECOVASOS CARIBE SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ECOICOPORES",
+      "name": "Ecoicopores",
+      "aliases": [
+        "ECOICOPORES SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ECOPLAST_CENTRO",
+      "name": "Ecoplast Centro",
+      "aliases": [
+        "ECOPLAST CENTRO SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "AMI_SOLUCIONES_SOSTENIBLES",
+      "name": "Ami Soluciones Sostenibles",
+      "aliases": [
+        "AMI SOLUCIONES SOSTENIBLES SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DISTRIBUIDORA_AURORA_PARADA",
+      "name": "Distribuidora Aurora Parada",
+      "aliases": [
+        "DISTRIBUIDORA AURORA PARADA SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ROSEPLAST_QUIMICOS",
+      "name": "Roseplast Quimicos",
+      "aliases": [
+        "ROSEPLAST QUIMICOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ENPLASANT",
+      "name": "Enplasant",
+      "aliases": [
+        "ENPLASANT"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "DESEPLAST_MH",
+      "name": "Deseplast Mh",
+      "aliases": [
+        "DESEPLAST MH SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "EL_CONTAINER_CAJAS_Y_ROLLOS",
+      "name": "El Container Cajas Y Rollos",
+      "aliases": [
+        "EL CONTAINER , CAJS Y ROLLOS",
+        "EL CONTAINER CAJAS Y ROLLOS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "PROMOCIONES_FANTASTICO",
+      "name": "Promociones Fantastico",
+      "aliases": [
+        "PROMOCIONES FANTASTICO SAS"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "ALEXISCO",
+      "name": "Alexisco",
+      "aliases": [
+        "ALEXISCO"
+      ],
+      "status": "active"
+    }
+  ]
+}

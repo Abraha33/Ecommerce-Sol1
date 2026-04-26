@@ -1,0 +1,140 @@
+{
+  "profiles": [
+    {
+      "profile_id": "papeles_reposteria",
+      "applies_to": ["H01", "H02", "H03", "N006", "N008"],
+      "required": ["material", "uso"],
+      "optional": ["ancho_cm", "largo_cm", "gramaje_gsm", "anti_grasa"],
+      "variant_attributes": ["ancho_cm", "largo_cm"],
+      "search_facets": ["material", "uso"]
+    },
+    {
+      "profile_id": "cubiertos_desechables",
+      "applies_to": ["N011", "N012"],
+      "required": ["material", "tipo"],
+      "optional": ["color", "empaque_unidades"],
+      "variant_attributes": ["color"],
+      "search_facets": ["material", "tipo"]
+    },
+    {
+      "profile_id": "platos_bandejas",
+      "applies_to": ["N016", "N017", "N018", "N019", "N020", "N021", "N022", "N026"],
+      "required": ["material", "diametro_cm"],
+      "optional": ["color", "compartimentos"],
+      "variant_attributes": ["diametro_cm"],
+      "search_facets": ["material", "diametro_cm"]
+    },
+    {
+      "profile_id": "peliculas_plasticas",
+      "applies_to": ["N023", "N024"],
+      "required": ["ancho_cm", "largo_m"],
+      "optional": ["calibre_micras", "material"],
+      "variant_attributes": ["ancho_cm", "calibre_micras"],
+      "search_facets": ["calibre_micras"]
+    },
+    {
+      "profile_id": "cintas",
+      "applies_to": ["N031", "N032", "N033"],
+      "required": ["ancho_mm", "largo_m"],
+      "optional": ["color", "adhesivo_tipo"],
+      "variant_attributes": ["ancho_mm"],
+      "search_facets": ["color"]
+    },
+    {
+      "profile_id": "vasos",
+      "applies_to": ["N037", "N038", "N039"],
+      "required": ["capacidad_ml", "material"],
+      "optional": ["color"],
+      "variant_attributes": ["capacidad_ml"],
+      "search_facets": ["capacidad_ml", "material"]
+    },
+    {
+      "profile_id": "copas",
+      "applies_to": ["N034", "N035", "N036"],
+      "required": ["capacidad_ml", "tipo"],
+      "optional": ["material"],
+      "variant_attributes": ["capacidad_ml"],
+      "search_facets": ["tipo"]
+    },
+    {
+      "profile_id": "botellas_frascos",
+      "applies_to": ["N040", "N041"],
+      "required": ["capacidad_ml"],
+      "optional": ["material", "tipo_tapa"],
+      "variant_attributes": ["capacidad_ml"],
+      "search_facets": ["tipo_tapa"]
+    },
+    {
+      "profile_id": "pitillos",
+      "applies_to": ["N042", "N043", "N044"],
+      "required": ["tipo"],
+      "optional": ["color", "largo_cm"],
+      "variant_attributes": ["color"],
+      "search_facets": ["tipo"]
+    },
+    {
+      "profile_id": "higiene_quimicos",
+      "applies_to": ["N045", "N046"],
+      "required": ["contenido_ml"],
+      "optional": ["tipo", "fragancia"],
+      "variant_attributes": ["contenido_ml"],
+      "search_facets": ["tipo"]
+    },
+    {
+      "profile_id": "proteccion_personal",
+      "applies_to": ["N050", "N051", "N052"],
+      "required": ["material"],
+      "optional": ["talla", "color"],
+      "variant_attributes": ["talla"],
+      "search_facets": ["material"]
+    },
+    {
+      "profile_id": "bolsas",
+      "applies_to": ["N053", "N054", "N055", "N056", "N058"],
+      "required": ["ancho_cm", "alto_cm"],
+      "optional": ["material", "calibre_micras"],
+      "variant_attributes": ["ancho_cm", "alto_cm"],
+      "search_facets": ["material"]
+    },
+    {
+      "profile_id": "bolsas_hermeticas",
+      "applies_to": ["N057", "N089", "N090", "N091", "N092", "N093"],
+      "required": ["tipo_cierre"],
+      "optional": ["material", "capacidad_gr"],
+      "variant_attributes": ["capacidad_gr"],
+      "search_facets": ["tipo_cierre"]
+    },
+    {
+      "profile_id": "cajas",
+      "applies_to": ["N059", "N060", "N061", "N062", "N063", "N064", "N065"],
+      "required": ["largo_cm", "ancho_cm", "alto_cm"],
+      "optional": ["material", "ventana"],
+      "variant_attributes": ["largo_cm", "ancho_cm"],
+      "search_facets": ["material"]
+    },
+    {
+      "profile_id": "contenedores_domicilio",
+      "applies_to": ["N068", "N069", "N070", "N071", "N072", "N073"],
+      "required": ["capacidad_ml"],
+      "optional": ["material", "compartimentos"],
+      "variant_attributes": ["capacidad_ml"],
+      "search_facets": ["material"]
+    },
+    {
+      "profile_id": "bowls_tazones",
+      "applies_to": ["N076", "N082", "N083", "N085"],
+      "required": ["capacidad_ml"],
+      "optional": ["material"],
+      "variant_attributes": ["capacidad_ml"],
+      "search_facets": ["material"]
+    },
+    {
+      "profile_id": "moldes_aluminio",
+      "applies_to": ["N077", "N078", "N079", "N080", "N081"],
+      "required": ["tipo"],
+      "optional": ["largo_cm", "ancho_cm", "alto_cm"],
+      "variant_attributes": ["largo_cm"],
+      "search_facets": ["tipo"]
+    }
+  ]
+}

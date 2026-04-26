@@ -1,0 +1,10 @@
+{
+  "name": "ecommerce-sol1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "clean": "node scripts/clean_repo.js",
+    "etl": "node scripts/run.js",
+    "run": "node scripts/run.js"
+  }
+}

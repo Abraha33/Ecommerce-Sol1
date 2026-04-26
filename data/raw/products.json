@@ -1,0 +1,29 @@
+[
+  {
+    "sku": "851",
+    "category": "Desechables - De pet - CupCakes",
+    "nombre": "VisualPack VI-1A Base 6-cm Cupcake 1 Und [Darnel]",
+    "description": "Contenedores perfectos para los postres más pequeños. Alta visibilidad con botones de ajuste seguro Largo: [9.2 CM] / Ancho:[9.2 CM] / Alto: [7.9 CM]",
+    "synonyms": "",
+    "image_url": "https://www.ecoplastcentro.com/fotos/25279.jpg",
+    "main_price": 800.0,
+    "variants": [
+      {
+        "presentation": "Und (es)",
+        "price": 800.0
+      },
+      {
+        "presentation": "A partir de 10",
+        "price": 4600.0
+      },
+      {
+        "presentation": "A partir de 100",
+        "price": 43450.0
+      },
+      {
+        "presentation": "Caja x 200 und (es)",
+        "price": 86900.0
+      }
+    ]
+  }
+]

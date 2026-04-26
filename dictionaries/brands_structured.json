@@ -1,0 +1,453 @@
+{
+  "brands": [
+    {
+      "id": "ACMELEON",
+      "name": "Acmeleon",
+      "aliases": []
+    },
+    {
+      "id": "ALICO",
+      "name": "Alico",
+      "aliases": []
+    },
+    {
+      "id": "AMI",
+      "name": "Ami",
+      "aliases": []
+    },
+    {
+      "id": "BAMBU",
+      "name": "Bambu",
+      "aliases": []
+    },
+    {
+      "id": "BARVAL",
+      "name": "Barval",
+      "aliases": []
+    },
+    {
+      "id": "CARLYPLAST",
+      "name": "Carlyplast",
+      "aliases": []
+    },
+    {
+      "id": "CARVAJAL",
+      "name": "Carvajal",
+      "aliases": []
+    },
+    {
+      "id": "CELLUX",
+      "name": "Cellux",
+      "aliases": []
+    },
+    {
+      "id": "CHEVERE",
+      "name": "Chevere",
+      "aliases": []
+    },
+    {
+      "id": "COENPLAST",
+      "name": "Coenplast",
+      "aliases": []
+    },
+    {
+      "id": "DARNEL",
+      "name": "Darnel",
+      "aliases": []
+    },
+    {
+      "id": "DISTRIPLAS",
+      "name": "Distriplas",
+      "aliases": []
+    },
+    {
+      "id": "ECOPLASTER",
+      "name": "Ecoplaster",
+      "aliases": []
+    },
+    {
+      "id": "ECOVASOS",
+      "name": "Ecovasos",
+      "aliases": []
+    },
+    {
+      "id": "EL_CONTAINER",
+      "name": "El Container",
+      "aliases": []
+    },
+    {
+      "id": "EL_REY",
+      "name": "El Rey",
+      "aliases": []
+    },
+    {
+      "id": "EL_SOL",
+      "name": "El Sol",
+      "aliases": []
+    },
+    {
+      "id": "ELITE",
+      "name": "Elite",
+      "aliases": []
+    },
+    {
+      "id": "ETERNA",
+      "name": "Eterna",
+      "aliases": []
+    },
+    {
+      "id": "FABOL",
+      "name": "Fabol",
+      "aliases": []
+    },
+    {
+      "id": "FABRICA_PALITOS",
+      "name": "Fabrica Palitos",
+      "aliases": []
+    },
+    {
+      "id": "FABRIPOR",
+      "name": "Fabripor",
+      "aliases": []
+    },
+    {
+      "id": "FADEVESA",
+      "name": "Fadevesa",
+      "aliases": []
+    },
+    {
+      "id": "FAMILIA",
+      "name": "Familia",
+      "aliases": []
+    },
+    {
+      "id": "FAYCO",
+      "name": "Fayco",
+      "aliases": []
+    },
+    {
+      "id": "FESTIVAL",
+      "name": "Festival",
+      "aliases": []
+    },
+    {
+      "id": "FLORIDA",
+      "name": "Florida",
+      "aliases": []
+    },
+    {
+      "id": "FORMOSA",
+      "name": "Formosa",
+      "aliases": []
+    },
+    {
+      "id": "FRESCH",
+      "name": "Fresch",
+      "aliases": []
+    },
+    {
+      "id": "GENERAL",
+      "name": "General",
+      "aliases": []
+    },
+    {
+      "id": "GOLDEN",
+      "name": "Golden",
+      "aliases": []
+    },
+    {
+      "id": "GUTVAN",
+      "name": "Gutvan",
+      "aliases": []
+    },
+    {
+      "id": "HOUSE",
+      "name": "House",
+      "aliases": []
+    },
+    {
+      "id": "ICOPORMEDELLIN",
+      "name": "Icopormedellin",
+      "aliases": []
+    },
+    {
+      "id": "INCOLPA",
+      "name": "Incolpa",
+      "aliases": []
+    },
+    {
+      "id": "INNOVARTE",
+      "name": "Innovarte",
+      "aliases": []
+    },
+    {
+      "id": "JAZA",
+      "name": "Jaza",
+      "aliases": []
+    },
+    {
+      "id": "JORGE_HERNANDEZ",
+      "name": "Jorge Hernandez",
+      "aliases": []
+    },
+    {
+      "id": "JPLAST",
+      "name": "Jplast",
+      "aliases": []
+    },
+    {
+      "id": "LAR",
+      "name": "Lar",
+      "aliases": []
+    },
+    {
+      "id": "LASTRA",
+      "name": "Lastra",
+      "aliases": []
+    },
+    {
+      "id": "MEDIMAX",
+      "name": "Medimax",
+      "aliases": []
+    },
+    {
+      "id": "MEDSONIC",
+      "name": "Medsonic",
+      "aliases": []
+    },
+    {
+      "id": "MI_CHEF",
+      "name": "Mi Chef",
+      "aliases": []
+    },
+    {
+      "id": "MILCAJAS",
+      "name": "Milcajas",
+      "aliases": []
+    },
+    {
+      "id": "MIO",
+      "name": "Mio",
+      "aliases": []
+    },
+    {
+      "id": "MIX",
+      "name": "Mix",
+      "aliases": []
+    },
+    {
+      "id": "NELTA",
+      "name": "Nelta",
+      "aliases": []
+    },
+    {
+      "id": "NOVAPLAST",
+      "name": "Novaplast",
+      "aliases": []
+    },
+    {
+      "id": "NUBE",
+      "name": "Nube",
+      "aliases": []
+    },
+    {
+      "id": "ONE",
+      "name": "One",
+      "aliases": []
+    },
+    {
+      "id": "OPTIONSA",
+      "name": "Optionsa",
+      "aliases": []
+    },
+    {
+      "id": "PAPELES_REGIONALES",
+      "name": "Papeles Regionales",
+      "aliases": []
+    },
+    {
+      "id": "PARAFIN_MEDELLI",
+      "name": "Parafin Medelli",
+      "aliases": []
+    },
+    {
+      "id": "PHOENIX",
+      "name": "Phoenix",
+      "aliases": []
+    },
+    {
+      "id": "PIEDRAHITA",
+      "name": "Piedrahita",
+      "aliases": []
+    },
+    {
+      "id": "PLASTICOS_JD",
+      "name": "Plasticos Jd",
+      "aliases": []
+    },
+    {
+      "id": "PLASTIGARZON",
+      "name": "Plastigarzon",
+      "aliases": []
+    },
+    {
+      "id": "PLASTIMAX",
+      "name": "Plastimax",
+      "aliases": []
+    },
+    {
+      "id": "PLASTISAG",
+      "name": "Plastisag",
+      "aliases": []
+    },
+    {
+      "id": "PRODESCOL",
+      "name": "Prodescol",
+      "aliases": []
+    },
+    {
+      "id": "PROTEX",
+      "name": "Protex",
+      "aliases": []
+    },
+    {
+      "id": "QUINTER",
+      "name": "Quinter",
+      "aliases": []
+    },
+    {
+      "id": "REFISAL",
+      "name": "Refisal",
+      "aliases": []
+    },
+    {
+      "id": "REGIONAL",
+      "name": "Regional",
+      "aliases": []
+    },
+    {
+      "id": "RINHO",
+      "name": "Rinho",
+      "aliases": []
+    },
+    {
+      "id": "SANTAMARIA",
+      "name": "Santamaria",
+      "aliases": []
+    },
+    {
+      "id": "SKAAP",
+      "name": "Skaap",
+      "aliases": []
+    },
+    {
+      "id": "SNEIDER",
+      "name": "Sneider",
+      "aliases": []
+    },
+    {
+      "id": "SOLUZZIPER",
+      "name": "Soluzziper",
+      "aliases": []
+    },
+    {
+      "id": "STAR_PLASTIC",
+      "name": "Star Plastic",
+      "aliases": []
+    },
+    {
+      "id": "SUPERPLAST",
+      "name": "Superplast",
+      "aliases": []
+    },
+    {
+      "id": "TAMI",
+      "name": "Tami",
+      "aliases": []
+    },
+    {
+      "id": "TATIPLAS",
+      "name": "Tatiplas",
+      "aliases": []
+    },
+    {
+      "id": "TECNIROLLOS",
+      "name": "Tecnirollos",
+      "aliases": []
+    },
+    {
+      "id": "TISU",
+      "name": "Tisu",
+      "aliases": []
+    },
+    {
+      "id": "TODO_ASEO",
+      "name": "Todo Aseo",
+      "aliases": []
+    },
+    {
+      "id": "UNIBOL",
+      "name": "Unibol",
+      "aliases": []
+    },
+    {
+      "id": "URIBE_PLAST",
+      "name": "Uribe Plast",
+      "aliases": []
+    },
+    {
+      "id": "VASANDER",
+      "name": "Vasander",
+      "aliases": []
+    },
+    {
+      "id": "WILLIVALERO",
+      "name": "Willivalero",
+      "aliases": []
+    },
+    {
+      "id": "YESTER",
+      "name": "Yester",
+      "aliases": []
+    }
+  ],
+  "suppliers_candidates": [
+    {
+      "id": "ECOBOLSAS-CARIBE",
+      "name": "Ecobolsas-Caribe",
+      "aliases": []
+    },
+    {
+      "id": "INCOMAD_SAS",
+      "name": "Incomad Sas",
+      "aliases": []
+    },
+    {
+      "id": "PROMOCIONES_FANTASTICAS",
+      "name": "Promociones Fantasticas",
+      "aliases": []
+    },
+    {
+      "id": "SUQUIN_SAS",
+      "name": "Suquin Sas",
+      "aliases": []
+    }
+  ],
+  "review": [
+    {
+      "id": "CAJAS_Y_ESTILOS",
+      "name": "Cajas Y Estilos",
+      "aliases": []
+    },
+    {
+      "id": "CINTAS_Y_PEGAS",
+      "name": "Cintas Y Pegas",
+      "aliases": []
+    },
+    {
+      "id": "PELETERIA_Y_LOMAS",
+      "name": "Peleteria Y Lomas",
+      "aliases": []
+    }
+  ]
+}

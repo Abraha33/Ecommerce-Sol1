@@ -1,0 +1,25 @@
+{
+  "attributes_definition": {
+    "variant_attributes": {
+      "size": "string (Ej: '12oz', '15x15')",
+      "color": "string (Ej: 'Transparente', 'Dorado', 'Kraft')",
+      "material": "string (Ej: 'PET', 'Cartón', 'Polipapel', 'Aluminio')",
+      "shape": "string (Ej: 'Redondo', 'Cuadrado', 'Rectangular')",
+      "capacity": "number (Ej: 12, 500. Solo el valor numérico sin letras)",
+      "unit_measure": "string (Ej: 'oz', 'ml', 'cm', 'mm')"
+    },
+    "logistics_dimensions": {
+      "length": "number (Largo en cm)",
+      "width": "number (Ancho en cm)",
+      "height": "number (Alto en cm)",
+      "weight": "number (Peso en kg o gramos, crucial para cotizar envíos)"
+    },
+    "commercial_presentation": {
+      "unit_base": "string (Ej: 'unidad', 'paquete', 'bulto', 'caja_master')",
+      "factor_conversion": "number (Cantidad de unidades por presentación. Ej: 50 para un paquete de 50 vasos)",
+      "price": "number (Precio de venta exacto de esta presentación)",
+      "sku_reference": "string (El código del SKU variante al que pertenece esta presentación)",
+      "barcode": "string (Código de barras específico del paquete/bulto, si aplica)"
+    }
+  }
+}
